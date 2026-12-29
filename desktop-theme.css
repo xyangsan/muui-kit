@@ -1,0 +1,111 @@
+/* Shared desktop surfaces. Keep these in sync with ui-kit/src/theme.ts. */
+:root {
+  color-scheme: light;
+  --canvas: #fff;
+  --sidebar: #f9fafb;
+  --mu-bg-color: #fff;
+  --mu-overlay-bg: #fff;
+  --mu-input-bg: #fff;
+  --well: #f1f4f8;
+  --hover: #1c19170e;
+  --line: #e6e9ee;
+  --mu-border-color: #d6dbe3;
+  --mu-text-primary: #1a1c1f;
+  --mu-text-regular: #454e5c;
+  --mu-text-secondary: #687385;
+  --placeholder: #858e9c;
+  --mu-color-primary: #3a83f7;
+  --mu-color-link: #2066d7;
+  --mu-button-bg: #20242a;
+  --mu-button-text: #ffffff;
+  --mu-color-success: #128158;
+  --mu-color-warning: #ab6409;
+  --mu-color-danger: #c9394b;
+  --violet: #7753ce;
+  --shade: rgb(19 25 36 / 32%);
+  --floating: 0 12px 36px -6px #14254024, 0 3px 8px #192b4109;
+  --shadow: 0 1px 2px #0c23410a;
+  --dot: #dfe5ee;
+  --font: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  --mono: "Cascadia Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  --mu-radius: 12px;
+  --mu-card-radius: 18px;
+  --mu-control-height: 38px;
+  --mu-font-size: 14px;
+}
+:root.mu-preview, [data-mu], #mu-toast {
+  --accent: var(--mu-color-primary);
+  --link: var(--mu-color-link);
+  --green: var(--mu-color-success);
+  --red: var(--mu-color-danger);
+  --orange: var(--mu-color-warning);
+  --primary: var(--mu-button-bg);
+  --on-primary: var(--mu-button-text);
+  --surface: var(--mu-bg-color);
+  --field: var(--mu-input-bg);
+  --edge: var(--mu-border-color);
+  --ink: var(--mu-text-primary);
+  --text: var(--mu-text-regular);
+  --muted: var(--mu-text-secondary);
+  --radius: var(--mu-radius);
+  --card-radius: var(--mu-card-radius);
+  --raised: var(--mu-overlay-bg);
+  --soft: color-mix(in srgb, var(--accent) 11%, var(--surface));
+  --ring: 0 0 0 3px color-mix(in srgb, var(--accent) 15%, transparent);
+}
+:root[data-mu-theme="dark"] {
+  color-scheme: dark;
+  --canvas: #171717;
+  --sidebar: #1f1f1f;
+  --mu-bg-color: #242424;
+  --mu-overlay-bg: #2c2c2c;
+  --mu-input-bg: #2a2a2a;
+  --well: #1b1b1b;
+  --hover: #ffffff10;
+  --line: #373739;
+  --mu-border-color: #49494e;
+  --mu-text-primary: #f2f2f0;
+  --mu-text-regular: #d1d1d4;
+  --mu-text-secondary: #a6a6af;
+  --placeholder: #98989e;
+  --mu-color-primary: #8974ff;
+  --mu-color-link: #b4a8ff;
+  --mu-button-bg: #e7e4fc;
+  --mu-button-text: #202025;
+  --mu-color-success: #64d6a0;
+  --mu-color-warning: #f4b860;
+  --mu-color-danger: #ff858e;
+  --violet: #c49afa;
+  --shade: rgb(0 0 0 / 55%);
+  --floating: 0 15px 42px #0007;
+  --shadow: 0 1px 2px #0002;
+  --dot: #373739;
+}
+/* Keep document resets inside MuUI when using the standalone loader. */
+:where(.mu-preview *,[data-mu],[data-mu] *,#mu-toast,#mu-toast *) { box-sizing: border-box; }
+:where(.mu-preview,[data-mu],#mu-toast) [hidden], [data-mu][hidden] { display: none !important; }
+.mu-preview body { margin:0; background:var(--canvas); }
+.mu-preview body, :where([data-mu],#mu-toast) {
+  color:var(--ink); font:var(--mu-font-size)/1.55 var(--font); -webkit-font-smoothing:antialiased;
+}
+:where(.mu-preview,[data-mu],#mu-toast) {
+  :is(h1,h2,h3,p,pre) { margin:0; }
+  a { color:inherit; text-decoration:none; }
+  :is(button,input,select,textarea) { font:inherit; color:inherit; }
+  button { padding:0; background:none; border:0; cursor:pointer; }
+  :is(:disabled,[aria-disabled="true"]) { cursor:not-allowed; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  :is(button,a,summary) { -webkit-tap-highlight-color:transparent; }
+  input { min-width:0; accent-color:var(--accent); }
+  input::placeholder { color:var(--placeholder); opacity:1; }
+  input[type="search"]::-webkit-search-cancel-button { display:none; }
+  input:is([type="checkbox"],[type="radio"]) { width:16px; height:16px; flex:none; margin:0; cursor:pointer; }
+  input[type="range"] { cursor:pointer; }
+  :is(code,kbd,pre) { font-family:var(--mono); }
+  :is(svg,img) { vertical-align:middle; }
+  ::selection { background:color-mix(in srgb,var(--accent) 24%,transparent); }
+  * { scrollbar-width:thin; scrollbar-color:color-mix(in srgb,var(--muted) 32%,transparent) transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.mu-preview,[data-mu],#mu-toast) * { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

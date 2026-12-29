@@ -1,0 +1,33 @@
+# Installed dependencies and caches
+node_modules/
+.pnpm-store/
+.npm/
+.cache/
+*.tsbuildinfo
+
+# Package and generated preview
+/dist/
+/preview-dist/
+*.tgz
+
+# Browser tests and local logs
+/coverage/
+/playwright-report/
+/test-results/
+*.log
+
+# Private settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN" class="mu-preview">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MuUI Kit · Vue 3 组件库</title>
+  <link rel="icon" href="./muui-kit.png">
+  <link rel="stylesheet" href="./preview-dist/vue.css">
+  <link rel="stylesheet" href="./desktop-theme.css">
+  <link rel="stylesheet" href="./components.css">
+  <link rel="stylesheet" href="./preview.css">
+  <script defer src="./icons.js"></script>
+  <script defer src="./core.js"></script>
+  <script defer src="./fields.js"></script>
+  <script defer src="./pickers.js"></script>
+  <script defer src="./forms.js"></script>
+  <script defer src="./examples.js"></script>
+  <script defer src="./data.js"></script>
+  <script defer src="./feedback.js"></script>
+  <script defer src="./children.js"></script>
+  <script defer src="./structures.js"></script>
+  <script defer src="./elements.js"></script>
+  <script defer src="./api.js"></script>
+  <script defer src="./theme.js"></script>
+  <script defer src="./icon-browser.js"></script>
+  <script defer src="./editor.js"></script>
+  <script defer src="./guide.js"></script>
+  <script defer src="./preview-dist/vue.js"></script>
+  <script defer src="./preview.js"></script>
+</head>
+<body>
+  <header class="mu-bar">
+    <div id="menuTrigger"></div>
+    <a class="mu-brand" href="#overview"><img src="./muui-kit.png" width="36" height="36" alt="">MuUI Kit<small>Vue 3 · 3.0.0</small></a>
+    <nav aria-label="主导航" class="mu-main-nav"></nav>
+    <div class="mu-tools">
+      <div id="searchTrigger"></div>
+      <div id="languageButton"></div>
+      <div id="themeButton"></div>
+      <div class="mu-segments" id="themeToggle" role="group" aria-label="预览主题"></div>
+      <div id="githubLink"></div>
+    </div>
+  </header>
+  <div class="mu-frame">
+    <button class="mu-scrim" aria-label="收起目录" hidden></button>
+    <aside id="sidebar" aria-label="组件目录"></aside>
+    <main id="sections" tabindex="-1"></main>
+  </div>
+  <dialog class="mu-command" aria-label="搜索组件和图标">
+    <div class="mu-command-field">
+      <mu-icon name="search" size="23"></mu-icon>
+      <div id="commandInput"></div>
+      <div id="commandClose"></div>
+    </div>
+    <div id="results" role="listbox"></div>
+    <footer>↑ ↓ 选择　 Enter 打开　 Esc 关闭</footer>
+  </dialog>
+  <div id="mu-toast" class="mu-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

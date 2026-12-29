@@ -1,0 +1,73 @@
+{
+  "name": "muui-kit",
+  "version": "3.0.0",
+  "description": "MuUI Kit – Vue 3 UI components with TypeScript, themeable controls and 212 icons. 适用于 Vue 3 的桌面端组件库，内置表单校验、数据表格与明暗主题。",
+  "license": "MIT",
+  "author": "XYANG",
+  "homepage": "https://github.com/xyangsan/muui-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xyangsan/muui-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xyangsan/muui-kit/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "muui-kit",
+    "muui",
+    "vue",
+    "vue3",
+    "vue3-ui",
+    "vue-components",
+    "ui-library",
+    "component-library",
+    "typescript",
+    "icons",
+    "dark-mode",
+    "组件库"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./style.css": "./dist/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:docs": "node scripts/site.mjs",
+    "typecheck": "npm run build && tsc --noEmit",
+    "test": "npm run build && npm run build:docs && node tests/browser.mjs",
+    "verify:pack": "node tests/package.mjs",
+    "prepack": "npm run build",
+    "preview": "npm pack --silent && npm run build:docs",
+    "docs:cover": "npm run build && node scripts/cover.mjs"
+  },
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0",
+    "playwright-core": "^1.57.0",
+    "typescript": "~5.9.3",
+    "vue": "3.5.48",
+    "vue-tsc": "^3.1.0"
+  }
+}
