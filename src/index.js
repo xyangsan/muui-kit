@@ -15,7 +15,7 @@ import { MuAvatar, MuAvatarGroup, MuImage, MuImageViewer } from './media.js'
 import { utils } from './tools.js'
 export * from './tools.js'
 export { MuButton, MuButtonGroup, MuLink, MuIcon, MuTypography, MuRow, MuCol, MuContainer, MuHeader, MuAside, MuMain, MuFooter, MuCard, MuDivider, MuInput, MuInputTag, MuInputOtp, MuInputNumber, MuSelect, MuOption, MuOptions, MuOptionGroup, MuSelectV2, MuCascader, MuCascaderPanel, MuRadio, MuRadioGroup, MuRadioButton, MuCheckbox, MuCheckboxGroup, MuCheckboxButton, MuSwitch, MuSlider, MuTimePicker, MuTimeSelect, MuDatePicker, MuDatePickerPanel, MuDateTimePicker, MuUpload, MuRate, MuColorPicker, MuColorPickerPanel, MuTransfer, MuForm, MuFormItem, MuTable, MuTableColumn, MuTableV2, MuTag, MuCheckTag, MuProgress, MuTree, MuTreeV2, MuPagination, MuBadge, MuTimeline, MuTimelineItem, MuCarousel, MuCarouselItem, MuToast, MuLoading, MuPopconfirm, MuTooltip, MuPopover, MuNavMenu, MuMenuItem, MuMenuItemGroup, MuSubMenu, MuTabs, MuTabPane, MuBreadcrumb, MuBreadcrumbItem, MuDropdown, MuDropdownMenu, MuDropdownItem, MuDropdownGroup, MuSteps, MuStep, MuDialog, MuDrawer, MuNotification, MuPageHeader, MuBacktop, MuAffix, MuSegmented, MuSkeleton, MuSkeletonItem, MuImage, MuImageViewer, MuDescriptions, MuDescriptionsItem, MuCalendar, MuAvatar, MuAvatarGroup, MuCollapse, MuCollapseItem, MuConfigProvider, toast, notification, iconNames, zhCn, en }
-export const version = '3.0.0'
+export const version = '3.0.1'
 export default {
   version, toast, notification, utils,
   install(app) {

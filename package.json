@@ -1,6 +1,6 @@
 {
   "name": "muui-kit",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "MuUI Kit – Vue 3 UI components with TypeScript, themeable controls and 212 icons. 适用于 Vue 3 的桌面端组件库，内置表单校验、数据表格与明暗主题。",
   "license": "MIT",
   "author": "XYANG",

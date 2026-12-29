@@ -143,7 +143,7 @@ basic('avatar','默认使用内置用户图标，也可在插槽中填写姓名�
 basic('calendar','默认从周一开始。点击日期选中，使用箭头切换月份。','<mu-calendar v-model="value" />',null)
 basic('descriptions','使用子组件将每个字段的名称和内容配对。',`<mu-descriptions>
   <mu-descriptions-item label="项目">MuUI Kit</mu-descriptions-item>
-  <mu-descriptions-item label="版本">3.0.0</mu-descriptions-item>
+  <mu-descriptions-item label="版本">3.0.1</mu-descriptions-item>
   <mu-descriptions-item label="许可">MIT</mu-descriptions-item>
 </mu-descriptions>`)
 basic('image','传入图片地址即可显示。',`<mu-image src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22150%22%3E%3Crect%20width%3D%22280%22%20height%3D%22150%22%20fill%3D%22%23bdddf8%22%2F%3E%3Ccircle%20cx%3D%22197%22%20cy%3D%2242%22%20r%3D%2224%22%20fill%3D%22%23fff5be%22%2F%3E%3Cpath%20d%3D%22M0%20140L100%2030%20230%20140%20280%2086V150H0Z%22%20fill%3D%22%234d82ae%22%2F%3E%3Cpath%20d%3D%22M0%2084Q80%20155%20173%20100T280%2088V150H0Z%22%20fill%3D%22%23213a66%22%2F%3E%3C%2Fsvg%3E" alt="山谷日出" />`)

@@ -1,4 +1,4 @@
-# MuUI Kit 3.0.0
+# MuUI Kit 3.0.1
 
 ![MuUI Kit for Vue 3 — workspace card with a progress bar, switch and actions](https://raw.githubusercontent.com/xyangsan/muui-kit/main/docs/cover.png)
 
@@ -152,29 +152,11 @@ export default {
 
 Use `accept="image"` for images or `accept="file"` for all files. For manual uploads, set `:auto-upload="false"`, supply `action` or `http-request` and call `submit()` on the component ref. Validate file types and sizes on the server as well.
 
-## Migration / 从 muui-vue 迁移
-
-将依赖和导入路径一起更新。组件名、`mu-` 标签、CSS 变量及插件用法保持不变。
-
-Replace the dependency and update both imports. Component names, `mu-` tags, CSS variables and plugin registration stay the same.
-
-```sh
-npm uninstall muui-vue
-npm install muui-kit@3.0.0
-```
-
-```diff
--import MuUI from 'muui-vue'
--import 'muui-vue/style.css'
-+import MuUI from 'muui-kit'
-+import 'muui-kit/style.css'
-```
-
 ## Utilities & styles / 工具与样式
 
-组件库内置 22 个工具函数。支持按需导入，也可在安装插件后通过 `this.$mu` 调用。打开本地预览的 API 页签即可运行示例。
+组件库内置 22 个工具函数。支持按需导入，也可在安装插件后通过 `this.$mu` 调用。每个工具函数页面均提供参数和返回值说明。
 
-Import any of the 22 helpers directly or access them via `this.$mu` after installing the plugin. The API tab includes runnable examples.
+Import any of the 22 helpers directly or access them via `this.$mu` after installing the plugin. Each utility page documents its parameters and return values.
 
 ```js
 import { formatTime, toQuery } from 'muui-kit'
@@ -191,23 +173,6 @@ Use `MuRow` and `MuCol` for the 24-column grid. Replace the removed layout wrapp
 <div class="mu-flex mu-gap-3 mu-border mu-rounded">
   <span class="mu-text-primary mu-ellipsis">Project overview</span>
 </div>
-```
-
-## Local preview / 本地预览
-
-在仓库根目录运行以下命令，然后打开 `index.html`。Run these commands from the repository root, then open `index.html`.
-
-```sh
-npm ci
-npm run preview
-```
-
-预览构建会生成离线包。将其复制到另一个 Vue 3 项目后，可用以下命令本地安装。
-
-The preview build also creates a tarball. Copy it into a Vue 3 project to install the local build.
-
-```sh
-npm install ./muui-kit-3.0.0.tgz
 ```
 
 [Development / 开发与测试](https://github.com/xyangsan/muui-kit/blob/main/CONTRIBUTING.md) · [MIT License © XYANG](https://github.com/xyangsan/muui-kit/blob/main/LICENSE)

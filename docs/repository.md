@@ -22,4 +22,3 @@
 1. 执行 [开发说明](../CONTRIBUTING.md) 中的测试，使用 `npm run preview` 生成预览和离线安装包。
 2. 在独立 Vue 3 项目中安装本地压缩包，确认 JavaScript 与 CSS 均来自 `muui-kit`。
 3. 执行 `npm pack --dry-run` 检查包内文件。封面、预览页、开发配置及测试均保留在仓库中。
-4. 从 `muui-vue` 迁移时，按 [README](../README.md) 更新依赖、锁文件及导入路径，在干净环境中确认可以安装 `muui-kit@3.0.0`。
