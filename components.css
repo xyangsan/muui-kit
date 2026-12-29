@@ -105,6 +105,10 @@ mu-icon[name=chevron-down],mu-icon[name=chevron-right] { transition:transform .1
 .mu-select-option[aria-selected=true]+.mu-select-option[aria-selected=true] { margin-top:2px; }
 .mu-select-option:disabled { opacity:.45; }
 .mu-select-option mu-icon[name=check],.mu-cascader-item mu-icon { margin-left:auto; }
+.mu-select-option:has(>small) { gap:6px; }
+.mu-select-option>small { min-width:0; font-weight:400; text-align:end; overflow:hidden; text-overflow:ellipsis; }
+.mu-select-option:has(>small)>mu-icon[name=check] { order:1; margin-left:0; }
+.mu-select-option[aria-selected=false]:has(>small)::after { content:""; flex:0 0 18px; }
 .mu-select-footer { padding:8px 10px 3px; border-top:1px solid var(--line); margin-top:5px; font-size:12px; color:var(--muted); }
 .mu-select-empty { padding:16px; font-size:13px; color:var(--muted); text-align:center; }
 .mu-cascader-panel { width:min(440px,calc(100vw - 24px)); }

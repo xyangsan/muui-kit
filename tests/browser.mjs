@@ -160,6 +160,14 @@ try{
   await live.getByText('自定义项目').waitFor()
   await page.click('[data-add-item]')
   await live.locator('.muui-select').click()
+  const optionLayout=await live.getByRole('option').evaluateAll(rows=>{
+    const details=rows.map(row=>row.querySelector('small').getBoundingClientRect().right)
+    const selected=rows.findIndex(row=>row.getAttribute('aria-selected')==='true')
+    const check=rows[selected].querySelector('.muui-icon').getBoundingClientRect()
+    return {offset:Math.max(...details)-Math.min(...details),gap:check.left-details[selected]}
+  })
+  assert.ok(optionLayout.offset<1,'Select option descriptions should share a right edge')
+  assert.ok(optionLayout.gap>=4&&optionLayout.gap<=8,'Select checkmark should stay close to the description')
   await live.getByRole('option').last().click()
   assert.equal(await read(),'5')
   await page.locator('.v-items [data-move="0"]').last().click()
